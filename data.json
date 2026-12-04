@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-03T22:57:28.087363+00:00",
-    "updated_at_cn": "2026-12-03 22:57",
+    "updated_at": "2026-12-04T12:10:16.735180+00:00",
+    "updated_at_cn": "2026-12-04 12:10",
     "version": "1.0"
   },
   "products": [
@@ -10,8 +10,8 @@
       "product_name": "Apple AirPods Pro (第三代)",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": null,
-      "jd_review_count": null,
+      "jd_rating": 5.0,
+      "jd_review_count": "0",
       "jd_url": "https://item.jd.com/100046036924.html",
       "pdd_min_price": null,
       "pdd_sales": null,
