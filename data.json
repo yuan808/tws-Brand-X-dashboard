@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-05T05:20:44.922455+00:00",
-    "updated_at_cn": "2026-12-05 05:20",
+    "updated_at": "2026-12-05T20:08:42.903422+00:00",
+    "updated_at_cn": "2026-12-05 20:08",
     "version": "1.0"
   },
   "products": [
@@ -46,8 +46,8 @@
       "product_name": "Redmi Buds 8",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": 5.0,
-      "jd_review_count": "0",
+      "jd_rating": null,
+      "jd_review_count": null,
       "jd_url": "https://item.jd.com/10124660095441.html",
       "pdd_min_price": null,
       "pdd_sales": null,
