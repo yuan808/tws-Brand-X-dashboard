@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-07T05:21:10.641900+00:00",
-    "updated_at_cn": "2026-12-07 05:21",
+    "updated_at": "2026-12-08T01:39:05.399806+00:00",
+    "updated_at_cn": "2026-12-08 01:39",
     "version": "1.0"
   },
   "products": [
@@ -22,8 +22,8 @@
       "product_name": "Sony WF-1000XM5",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": 5.0,
-      "jd_review_count": "0",
+      "jd_rating": null,
+      "jd_review_count": null,
       "jd_url": "https://item.jd.com/10080044644153.html",
       "pdd_min_price": null,
       "pdd_sales": null,
@@ -34,8 +34,8 @@
       "product_name": "HUAWEI FreeBuds Pro 4",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": null,
-      "jd_review_count": null,
+      "jd_rating": 5.0,
+      "jd_review_count": "0",
       "jd_url": "https://item.jd.com/10113739463179.html",
       "pdd_min_price": null,
       "pdd_sales": null,
