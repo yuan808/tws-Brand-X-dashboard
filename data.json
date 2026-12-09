@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-08T23:21:36.207865+00:00",
-    "updated_at_cn": "2026-12-08 23:21",
+    "updated_at": "2026-12-09T08:41:54.129243+00:00",
+    "updated_at_cn": "2026-12-09 08:41",
     "version": "1.0"
   },
   "products": [
@@ -22,8 +22,8 @@
       "product_name": "Sony WF-1000XM5",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": null,
-      "jd_review_count": null,
+      "jd_rating": 5.0,
+      "jd_review_count": "0",
       "jd_url": "https://item.jd.com/10080044644153.html",
       "pdd_min_price": null,
       "pdd_sales": null,
@@ -46,8 +46,8 @@
       "product_name": "Redmi Buds 8",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": null,
-      "jd_review_count": null,
+      "jd_rating": 5.0,
+      "jd_review_count": "0",
       "jd_url": "https://item.jd.com/10124660095441.html",
       "pdd_min_price": null,
       "pdd_sales": null,
