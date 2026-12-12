@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-12T05:33:23.099814+00:00",
-    "updated_at_cn": "2026-12-12 05:33",
+    "updated_at": "2026-12-12T13:02:28.014611+00:00",
+    "updated_at_cn": "2026-12-12 13:02",
     "version": "1.0"
   },
   "products": [
@@ -46,8 +46,8 @@
       "product_name": "Redmi Buds 8",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": 5.0,
-      "jd_review_count": "0",
+      "jd_rating": null,
+      "jd_review_count": null,
       "jd_url": "https://item.jd.com/10124660095441.html",
       "pdd_min_price": null,
       "pdd_sales": null,
@@ -58,8 +58,8 @@
       "product_name": "Samsung Galaxy Buds3 Pro",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": null,
-      "jd_review_count": null,
+      "jd_rating": 5.0,
+      "jd_review_count": "0",
       "jd_url": "https://item.jd.com/100108796707.html",
       "pdd_min_price": null,
       "pdd_sales": null,
