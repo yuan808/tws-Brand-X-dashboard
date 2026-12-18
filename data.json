@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-18T03:19:36.540437+00:00",
-    "updated_at_cn": "2026-12-18 03:19",
+    "updated_at": "2026-12-18T17:32:28.093631+00:00",
+    "updated_at_cn": "2026-12-18 17:32",
     "version": "1.0"
   },
   "products": [
@@ -58,8 +58,8 @@
       "product_name": "Samsung Galaxy Buds3 Pro",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": null,
-      "jd_review_count": null,
+      "jd_rating": 5.0,
+      "jd_review_count": "0",
       "jd_url": "https://item.jd.com/100108796707.html",
       "pdd_min_price": null,
       "pdd_sales": null,
