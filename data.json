@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-24T04:14:58.957802+00:00",
-    "updated_at_cn": "2026-12-24 04:14",
+    "updated_at": "2026-12-24T18:30:45.984376+00:00",
+    "updated_at_cn": "2026-12-24 18:30",
     "version": "1.0"
   },
   "products": [
@@ -34,8 +34,8 @@
       "product_name": "HUAWEI FreeBuds Pro 4",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": 5.0,
-      "jd_review_count": "0",
+      "jd_rating": null,
+      "jd_review_count": null,
       "jd_url": "https://item.jd.com/10113739463179.html",
       "pdd_min_price": null,
       "pdd_sales": null,
