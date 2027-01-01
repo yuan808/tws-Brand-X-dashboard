@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2027-01-01T04:44:09.636730+00:00",
-    "updated_at_cn": "2027-01-01 04:44",
+    "updated_at": "2027-01-01T19:37:58.597272+00:00",
+    "updated_at_cn": "2027-01-01 19:37",
     "version": "1.0"
   },
   "products": [
@@ -10,8 +10,8 @@
       "product_name": "Apple AirPods Pro (第三代)",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": null,
-      "jd_review_count": null,
+      "jd_rating": 5.0,
+      "jd_review_count": "0",
       "jd_url": "https://item.jd.com/100046036924.html",
       "pdd_min_price": null,
       "pdd_sales": null,
@@ -46,8 +46,8 @@
       "product_name": "Redmi Buds 8",
       "jd_price": null,
       "jd_origin_price": null,
-      "jd_rating": null,
-      "jd_review_count": null,
+      "jd_rating": 5.0,
+      "jd_review_count": "0",
       "jd_url": "https://item.jd.com/10124660095441.html",
       "pdd_min_price": null,
       "pdd_sales": null,
